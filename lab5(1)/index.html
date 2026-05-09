@@ -1,0 +1,73 @@
+<html>
+<head>
+    <meta name="author" content="Золотарев Александр Евгеньевич">
+    <meta name="keywords" content="лабораторная, работа, JavaScript, окна, формы">
+    <meta name="description" content="Мой первый простой сайт - Главная">
+    <meta http-equiv="content-type" content="text/html;">
+
+    <title>Главная - Мой первый простой сайт</title>
+
+    <link rel="stylesheet" type="text/css" href="styles/style.css">
+</head>
+<body>
+
+<div id="main">
+    <div id="header">
+        <h1><a href="index.html">Мой первый простой сайт</a></h1>
+    </div>
+
+    <div id="content">
+        <div id="left">
+            <h2>Навигация</h2>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="secret.html">Секретная страница</a></li>
+                <li><a href="sum.html">Сумматор</a></li>
+                <li><a href="calculator.html">Калькулятор</a></li>
+            </ul>
+
+            <h2>Ссылки</h2>
+            <ul>
+                <li><a href="http://yandex.ua" target="_blank">Яндекс</a></li>
+                <li><a href="http://google.com.ua" target="_blank">Google</a></li>
+            </ul>
+
+            <h2>Вход</h2>
+            <form action="index.html" method="post">
+                Пользователь:
+                <div align="right"><input name="login" type="text"></div>
+                Пароль:
+                <div align="right"><input name="pwd" type="password"></div>
+                <div align="right"><input name="ok" type="submit" value="Войти"></div>
+            </form>
+        </div>
+
+        <div id="right">
+            <h2>Главная страница</h2>
+            <p>Добро пожаловать на мой первый простой сайт!</p>
+            <h3>Лабораторная работа №5</h3>
+            <p>Тема: "Работа с формами, окнами и диалогами на JavaScript"</p>
+            <p><strong>Студент:</strong> Золотарев Александр Евгеньевич</p>
+            <p><strong>Группа:</strong> ИВТ-25</p>
+
+            <h3>Открыть страницу контактов в новом окне</h3>
+            <p>
+                <a href="page1.html" target="win" onclick="window.open('page1.html', 'win', 'width=400, height=300'); return false;">
+                    Открыть контакты
+                </a>
+            </p>
+
+            <h3>Страница с внешним скриптом</h3>
+            <p><a href="newpage.html">Перейти на страницу с внешним скриптом</a></p>
+        </div>
+
+        <div style="clear: both;"></div>
+
+        <div id="footer">
+            &copy; Золотарев Александр Евгеньевич
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
